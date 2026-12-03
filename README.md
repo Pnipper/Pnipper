@@ -1,0 +1,67 @@
+<p align="center">
+  <img src="assets/banner.png" alt="CryptoPounder: AI, cybersecurity, self-hosted apps, astrophotography" width="100%">
+</p>
+
+<p align="center">
+  Hi, I'm <b>Pnipper</b>, a developer in Greenville, SC. I build local-first AI assistants and self-hosted crypto tools<br>
+  that keep your data on your own hardware. Off the keyboard, I'm out shooting the night sky.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-0b0e12?style=for-the-badge&logo=python&logoColor=f59e0b" alt="Python">
+  <img src="https://img.shields.io/badge/Electron-0b0e12?style=for-the-badge&logo=electron&logoColor=f59e0b" alt="Electron">
+  <img src="https://img.shields.io/badge/React-0b0e12?style=for-the-badge&logo=react&logoColor=f59e0b" alt="React">
+  <img src="https://img.shields.io/badge/Ollama-0b0e12?style=for-the-badge&logo=ollama&logoColor=f59e0b" alt="Ollama">
+  <img src="https://img.shields.io/badge/Umbrel-0b0e12?style=for-the-badge&logo=umbrel&logoColor=f59e0b" alt="Umbrel">
+  <img src="https://img.shields.io/badge/HTML-0b0e12?style=for-the-badge&logo=html5&logoColor=f59e0b" alt="HTML">
+</p>
+
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/icon-blue.png" width="56" align="left" alt="">
+      <b><a href="https://github.com/Pnipper/TARS">TARS</a></b><br>
+      <sub>Desktop AI companion</sub>
+      <br clear="left"><br>
+      An Interstellar-style HUD with a cloud brain and an offline brain, Fish Audio and Piper voices, and offline voice input with push-to-talk and "Hey TARS".
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/icon-crimson.png" width="56" align="left" alt="">
+      <b><a href="https://github.com/Pnipper/BlockBunker">BlockBunker</a></b><br>
+      <sub>Offline crypto vault</sub>
+      <br clear="left"><br>
+      A single-file wallet and mining rig organizer. Track seed phrases, addresses and rig logins in your browser. No server, nothing uploaded.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/icon-emerald.png" width="56" align="left" alt="">
+      <b><a href="https://github.com/Pnipper/BlockBunker_Umbrel">BlockBunker for Umbrel</a></b><br>
+      <sub>Self-hosted on your home server</sub>
+      <br clear="left"><br>
+      BlockBunker as a one-click Umbrel app, installed from my CryptoPounder community app store.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/icon-violet.png" width="56" align="left" alt="">
+      <b><a href="https://github.com/Pnipper/Jarvis-V1-The-Uncensored-AI-Brain">Jarvis V1</a></b><br>
+      <sub>Voice AI assistant</sub>
+      <br clear="left"><br>
+      Talk or type to an assistant that runs in your browser, with an online Claude brain and an offline Ollama brain.
+    </td>
+  </tr>
+</table>
+
+## <img src="assets/icon-amber.png" width="28" align="top" alt=""> CryptoPounder app store for Umbrel
+
+Add my community app store to your Umbrel: **App Store → ⋯ → Community App Stores**, paste this address, then click **Add**.
+
+```
+https://github.com/Pnipper/BlockBunker
+```
+
+## Find me
+
+[![X](https://img.shields.io/badge/X-@TCryptopouner4-0b0e12?style=for-the-badge&logo=x&logoColor=f59e0b)](https://x.com/TCryptopouner4)
+[![TikTok](https://img.shields.io/badge/TikTok-@nipperdeepsky-0b0e12?style=for-the-badge&logo=tiktok&logoColor=f59e0b)](https://www.tiktok.com/@nipperdeepsky)
