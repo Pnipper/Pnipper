@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Hi, I'm <b>Pnipper</b>, a developer in Greenville, SC. I build local-first AI assistants and self-hosted crypto tools<br>
+  Hi, I'm <b>Pnipper</b>, a developer in Greenville, SC. I build local-first AI assistants and self-hosted crypto tools
   that keep your data on your own hardware. Off the keyboard, I'm out shooting the night sky.
 </p>
 
