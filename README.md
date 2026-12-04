@@ -16,6 +16,13 @@
   <img src="https://img.shields.io/badge/HTML-0b0e12?style=for-the-badge&logo=html5&logoColor=f59e0b" alt="HTML">
 </p>
 
+## 🔭 Photon Pounder: my astrophotography
+
+<a href="https://pnipper.github.io/dark-sky-notes/"><img src="https://pnipper.github.io/dark-sky-notes/images/gallery/m42.jpg" width="100%" alt="The Orion Nebula (M42), shot from Greenville, SC"></a>
+
+Nebulae, galaxies and the Moon, shot from Greenville, SC. The site has my photo gallery and a live "Sky tonight" forecast for your own town.
+**[Visit Photon Pounder →](https://pnipper.github.io/dark-sky-notes/)** · [Source](https://github.com/Pnipper/dark-sky-notes)
+
 ## Projects
 
 <table>
@@ -45,7 +52,7 @@
     </td>
     <td width="50%" valign="top">
       <img src="assets/icon-violet.png" width="56" align="left" alt="">
-      <b><a href="https://github.com/Pnipper/Jarvis-V1-The-Uncensored-AI-Brain">Jarvis V1</a></b><br>
+      <b><a href="https://github.com/Pnipper/Jarvis-V1">Jarvis V1</a></b><br>
       <sub>Voice AI assistant</sub>
       <br clear="left"><br>
       Talk or type to an assistant that runs in your browser, with an online Claude brain and an offline Ollama brain.
