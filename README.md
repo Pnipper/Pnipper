@@ -52,7 +52,7 @@ Nebulae, galaxies and the Moon, shot from Greenville, SC. The site has my photo 
     </td>
     <td width="50%" valign="top">
       <img src="assets/icon-violet.png" width="56" align="left" alt="">
-      <b><a href="https://github.com/Pnipper/Jarvis-V1-The-Uncensored-AI-Brain">Jarvis V1</a></b><br>
+      <b><a href="https://github.com/Pnipper/Jarvis-V1">Jarvis V1</a></b><br>
       <sub>Voice AI assistant</sub>
       <br clear="left"><br>
       Talk or type to an assistant that runs in your browser, with an online Claude brain and an offline Ollama brain.
