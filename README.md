@@ -79,6 +79,22 @@ Add my community app store to your Umbrel: **App Store → ⋯ → Community App
 https://github.com/Pnipper/BlockBunker
 ```
 
+## Thanks for stopping by
+
+Thank you for visiting my GitHub and checking out my work. I build these projects for fun and to keep people's data in their own hands, and I hope you enjoy them.
+
+**Questions, concerns or ideas for add-ons?** I'd love to hear them. Open an issue on any project (for example [BlockBunker issues](https://github.com/Pnipper/BlockBunker/issues)), or reach me on X or TikTok below.
+
+**Want to support my work?** Tips are never expected but always appreciated. These are my public donation addresses:
+
+| Coin | Address |
+| --- | --- |
+| Bitcoin (BTC) | `bc1qkajmm0alpv3w2l320vm65ftju3xcwaa92g8f4v` |
+| Ethereum (ETH) | `0x30302BF0dE11A3e60014E0f07B410A5A0FE50F03` |
+| Solana (SOL) | `7oJ7G9ZNu1wUSNkbdNBUtBjunLNXDvC8SRFZiTkTpDdn` |
+
+<sub>Send only BTC to the Bitcoin address, ETH (Ethereum network) to the Ethereum address, and SOL to the Solana address. Always double-check the first and last few characters after pasting.</sub>
+
 ## Find me
 
 [![X](https://img.shields.io/badge/X-@TCryptopouner4-0b0e12?style=for-the-badge&logo=x&logoColor=f59e0b)](https://x.com/TCryptopouner4)
