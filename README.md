@@ -39,7 +39,7 @@ Nebulae, galaxies and the Moon, shot from Greenville, SC. The site has my photo 
       <b><a href="https://github.com/Pnipper/BlockBunker">BlockBunker</a></b><br>
       <sub>Offline crypto vault</sub>
       <br clear="left"><br>
-      A single-file wallet and mining rig organizer. Track seed phrases, addresses and rig logins in your browser. No server, nothing uploaded.
+      An encrypted, single-file wallet and mining rig vault. Track seed phrases, multi-coin addresses and rig logins in your browser, and scan address QR codes. No server, nothing uploaded.
     </td>
   </tr>
   <tr>
@@ -48,7 +48,7 @@ Nebulae, galaxies and the Moon, shot from Greenville, SC. The site has my photo 
       <b><a href="https://github.com/Pnipper/BlockBunker_Umbrel">BlockBunker for Umbrel</a></b><br>
       <sub>Self-hosted on your home server</sub>
       <br clear="left"><br>
-      BlockBunker as a one-click Umbrel app, installed from my CryptoPounder community app store.
+      BlockBunker as a one-click Umbrel app with the same encrypted vault, installed from my CryptoPounder community app store.
     </td>
     <td width="50%" valign="top">
       <img src="assets/icon-jarvis.png" width="56" align="left" alt="">
