@@ -8,6 +8,10 @@
 </p>
 
 <p align="center">
+  <a href="https://pnipper.github.io/dark-sky-notes/"><img src="assets/website-banner.png" width="100%" alt="Visit my website: Photon Pounder at pnipper.github.io/dark-sky-notes"></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Python-0b0e12?style=for-the-badge&logo=python&logoColor=f59e0b" alt="Python">
   <img src="https://img.shields.io/badge/Electron-0b0e12?style=for-the-badge&logo=electron&logoColor=f59e0b" alt="Electron">
   <img src="https://img.shields.io/badge/React-0b0e12?style=for-the-badge&logo=react&logoColor=f59e0b" alt="React">
@@ -20,7 +24,7 @@
 
 <a href="https://pnipper.github.io/dark-sky-notes/"><img src="https://pnipper.github.io/dark-sky-notes/images/gallery/m42.jpg" width="100%" alt="The Orion Nebula (M42), shot from Greenville, SC"></a>
 
-Nebulae, galaxies and the Moon, shot from Greenville, SC. The site has my photo gallery and a live "Sky tonight" forecast for your own town.
+Nebulae, galaxies and the Moon, shot from Greenville, SC. The site has my photo gallery, a live "Sky tonight" forecast for your own town, and a free newsletter club with monthly sky events, moon phases and alerts.
 **[Visit Photon Pounder →](https://pnipper.github.io/dark-sky-notes/)** · [Source](https://github.com/Pnipper/dark-sky-notes)
 
 ## Projects
