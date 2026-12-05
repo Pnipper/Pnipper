@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/HTML-0b0e12?style=for-the-badge&logo=html5&logoColor=f59e0b" alt="HTML">
 </p>
 
-## 🔭 Photon Pounder: my astrophotography
+## <img src="assets/icon-photonpounder.png" width="28" align="top" alt=""> Photon Pounder: my astrophotography
 
 <a href="https://pnipper.github.io/dark-sky-notes/"><img src="https://pnipper.github.io/dark-sky-notes/images/gallery/m42.jpg" width="100%" alt="The Orion Nebula (M42), shot from Greenville, SC"></a>
 
@@ -28,7 +28,7 @@ Nebulae, galaxies and the Moon, shot from Greenville, SC. The site has my photo 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/icon-blue.png" width="56" align="left" alt="">
+      <img src="assets/icon-tars.png" width="56" align="left" alt="">
       <b><a href="https://github.com/Pnipper/TARS">TARS</a></b><br>
       <sub>Desktop AI companion</sub>
       <br clear="left"><br>
@@ -51,7 +51,7 @@ Nebulae, galaxies and the Moon, shot from Greenville, SC. The site has my photo 
       BlockBunker as a one-click Umbrel app, installed from my CryptoPounder community app store.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/icon-violet.png" width="56" align="left" alt="">
+      <img src="assets/icon-jarvis.png" width="56" align="left" alt="">
       <b><a href="https://github.com/Pnipper/Jarvis-V1">Jarvis V1</a></b><br>
       <sub>Voice AI assistant</sub>
       <br clear="left"><br>
@@ -60,7 +60,7 @@ Nebulae, galaxies and the Moon, shot from Greenville, SC. The site has my photo 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/icon-cyan.png" width="56" align="left" alt="">
+      <img src="assets/icon-sounddeck.png" width="56" align="left" alt="">
       <b><a href="https://github.com/Pnipper/sound-deck">Sound Deck</a></b><br>
       <sub>Game audio control panel</sub>
       <br clear="left"><br>
