@@ -58,6 +58,17 @@ Nebulae, galaxies and the Moon, shot from Greenville, SC. The site has my photo 
       Talk or type to an assistant that runs in your browser, with an online Claude brain and an offline Ollama brain.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/icon-cyan.png" width="56" align="left" alt="">
+      <b><a href="https://github.com/Pnipper/sound-deck">Sound Deck</a></b><br>
+      <sub>Game audio control panel</sub>
+      <br clear="left"><br>
+      Turn down explosions and bring out footsteps on Windows. An always-on-top strip with a footsteps button, dials, mic mute and a live analyzer.
+    </td>
+    <td width="50%" valign="top">
+    </td>
+  </tr>
 </table>
 
 ## <img src="assets/icon-amber.png" width="28" align="top" alt=""> CryptoPounder app store for Umbrel
