@@ -71,6 +71,12 @@ Nebulae, galaxies and the Moon, shot from Greenville, SC. The site has my photo 
       Turn down explosions and bring out footsteps on Windows. An always-on-top strip with a footsteps button, dials, mic mute and a live analyzer.
     </td>
     <td width="50%" valign="top">
+      <img src="assets/icon-golf.png" width="56" align="left" alt="">
+      <b><a href="https://github.com/Pnipper/weekly-golf-teams">Weekly Golf Teams</a></b><br>
+      <sub>Golf league team maker</sub>
+      <br clear="left"><br>
+      A player book and fair team maker for a weekly golf group. Rotates partners, balances handicaps and copies the teams for email. One offline file, nothing uploaded.
+      <a href="https://github.com/Pnipper/weekly-golf-teams/releases/latest/download/Weekly-Golf-Teams.html"><b>Download</b></a>
     </td>
   </tr>
 </table>
