@@ -99,9 +99,9 @@ Thank you for visiting my GitHub and checking out my work. I build these project
 
 | Coin | Address |
 | --- | --- |
-| Bitcoin (BTC) | `bc1qkajmm0alpv3w2l320vm65ftju3xcwaa92g8f4v` |
-| Ethereum (ETH) | `0x30302BF0dE11A3e60014E0f07B410A5A0FE50F03` |
-| Solana (SOL) | `7oJ7G9ZNu1wUSNkbdNBUtBjunLNXDvC8SRFZiTkTpDdn` |
+| Bitcoin (BTC) | `33LQgVavXvEATpXAUydipHyRanRAGb2aX2` |
+| Ethereum (ETH) | `0x5a0E7991D7f334BD269Ee3af96D30BcF5EEcB58b` |
+| Solana (SOL) | `BBTVbb1J5UXztAchtP1z9EfAWpJDVZWKzXidzVKQfRXU` |
 
 <sub>Send only BTC to the Bitcoin address, ETH (Ethereum network) to the Ethereum address, and SOL to the Solana address. Always double-check the first and last few characters after pasting.</sub>
 
